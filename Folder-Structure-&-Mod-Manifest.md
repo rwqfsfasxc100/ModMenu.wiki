@@ -1,3 +1,5 @@
+# Folder Structure
+
 The Mod Menu is very specific on a few things, especially revolving around folder structure, so it is a good idea to understand what it looks for.
 
 The structure for required files looks something like this:
@@ -11,4 +13,25 @@ These two files (ModMain.gd and ModFolder.tscn) have to be laid out exactly as s
 
 Outside of these two files, you can build the rest of the mod around them however you like, and using whatever names you want, as these two are the only two files whose names should be kept strictly to this convention, however I have kept the menu scene nearby the button scene in this example for convenience, as well as it being how I set it up for Derelict Delights (it's the mod I took the example code from, so it'll look similar to that mod.)
 
-[Next page](https://github.com/rwqfsfasxc100/ModMenu/wiki/Creating-the-Config-Button-and-Scenes)
+# Mod Manifest
+The last part to this involves sorting out a mod manifest file. An example one is provided that shows everything needed in it. All 14 keys are needed for it to work properly, so if you aren't using one, having it set to "" is perfectly fine.
+
+the minimal layout goes as follows:
+```
+[package]
+
+id="test.ExampleModConfigMod"
+name="Example ModMenu Config Mod"
+version="1.0.0"
+description="A demonstratory mod to get to grips with adding info to the Mod Menu"
+group="testing"
+github_homepage="https://github.com/example/repo/"
+github_releases="https://github.com/example/repo/releases/"
+discord_thread="https://discord.gg/dv/"
+nexus_page="https://www.nexusmods.com/dvringsofsaturn/mods/"
+donations_page="https://example.url"
+wiki_page="https://example.url"
+custom_link="https://example.url"
+custom_link_name="Example url for the custom link"
+```
+the quotes are left out from the example provided for ease of reading for this page. if you plan on using this, I would highly recommend reading them first.

@@ -118,3 +118,5 @@ Double clicking on this connection should bring you back to the same script, whe
 	lastFocus = get_focus_owner()
 ```
 Once these are in place, you should be good to save and close the files.
+
+[Next page](https://github.com/rwqfsfasxc100/ModMenu/wiki/Translation-Keys)

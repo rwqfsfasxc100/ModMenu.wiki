@@ -126,6 +126,8 @@ func _unhandled_input(event):
 
 var lastFocus = null```
 
+```
+
 ![image](https://github.com/user-attachments/assets/4c3837bb-e53c-4d72-8ae4-5e936f994ea6)
 
 Once that has been added, go back to the button scene, and click on the button node, then click the Node section to the right of the inspector panel. If there's a connection already set (as is displayed in the image), you'll want to right click it and then "disconnect". Next thing is to immediately double click the "pressed" signal, and it'll show a window like this: 

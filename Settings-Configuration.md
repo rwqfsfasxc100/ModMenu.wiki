@@ -91,20 +91,25 @@ The JSON variable close to the front of the file is your configuration set, spli
 Once you have finished renaming the variables you can save both files and close them. This next step is likely the hardest and most time consuming process of this, so I would highly recommend copying the example config menu file, or at least closely studying how it's built, as rebuilding it from scratch is a process I am not going to go through here.
 
 Once in the config menu scene, you'll want to focus on the tab nodes seen in the screenshot below (I have collapsed a majority of the node tree to make it more visible):
+
 ![image](https://github.com/user-attachments/assets/4359f39d-0d7e-45fc-b043-f388d0a76766)
 
 These translate to actual tabs in the config, where different settings can be grouped together. It doesn't have to directly correlate to the sections in the Settings.gd file, however it may be easier to work with if you take that mindset.
 
 Within each of these nodes are checkButton nodes, which act as basic toggles for stuff. You can do more advanced work with other nodes, but for the sake of simplicity, we'll deal with toggles.
+
 ![image](https://github.com/user-attachments/assets/fa5045e1-aee1-458c-8c11-6d449f6fd844)
 
 To make more of these, I find that it's easiest to just duplicate and edit the variables after (right clicking on the node -> duplicate).
 
 The three variables to focus on with these buttons are the `setting`, `section`, and `text `variables.
+
 ![image](https://github.com/user-attachments/assets/78e60f4c-18ce-47e7-a371-4ba4d9fefdd1)
+
 These are the options used to determine which toggle does what. The setting variable tells what the setting name it is, the section is for which section it belongs in, and the text is the name the button uses. Note how it's in a tag-like format similar to the node names of the tabs, which is the translation keys that will be dealt with later. The settings and sections should correlate to the JSON in the Settings.gd file, and will toggle them appropriately.
 
 Once you've added the tabs and buttons to your scene, the last part is to add another signal to the root node. Head to the popup node at the top, and once again click on the node tab to the right. You'll want to do a similar process to before by removing any signals, then double clicking on the `abount_to_show()` signal, then connecting it to the root node. It should look like this: 
+
 ![image](https://github.com/user-attachments/assets/21acbf1d-8cef-4a66-9976-a496ce6dcd62)
 
 Double clicking on this connection should bring you back to the same script, where you're going to add the following code to replace the `pass` function:

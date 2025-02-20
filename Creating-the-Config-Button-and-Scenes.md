@@ -87,7 +87,7 @@ The next part is tp set the positioning of the window right. I find that these f
     * Size: 800x, 750y
 
 From here, pretty much the last part is setting up the script and signals. If the config menu doesn't already have a script, head to it's scene and add a script. You'll want to add the following code before anything:
-`extends Popup
+```extends Popup
 
 func _ready():
 	get_tree().get_root().connect("size_changed", self, "_on_resize")
@@ -124,7 +124,7 @@ func _unhandled_input(event):
 		get_tree().set_input_as_handled()
 		
 
-var lastFocus = null`
+var lastFocus = null```
 
 ![image](https://github.com/user-attachments/assets/4c3837bb-e53c-4d72-8ae4-5e936f994ea6)
 

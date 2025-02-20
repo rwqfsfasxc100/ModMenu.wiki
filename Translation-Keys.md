@@ -1,9 +1,0 @@
-As you may have seen earlier in the tutorial, several text elements use a translation key rather than a plain text description. This allows for several languages to be supported without needing to rewrite large portions of code. Luckily Za'krin's modmain scripts already include a service, so this will just be a usage to it. Translation files are stored in the i18n folder, and can be named however you desire, although naming it after the language is a good practice. In the case of this example mod, i18n/en.txt will be used. This file starts with a header stating the localization, and in this case with English, is "locale|en", but will differ for your specific language. The "|" key is used as a splitting key for differentiating the key from the translation as it's very uncommon for translated text, but any key could be used. I'll go into this more when the ModMain side of this is handled.
-
-Pretty much each translation works on a newline with TRANSLATION|Translated text. This is done for each line, as shown in the example.
-
-Once you have your translations written, head back to the ModMain.gd file to add them. Translations can be added either on initialization, or on ready. Loading them involves the `updateTL()`function. This has two arguments: relative translation path and deliminator character. The relative translation path the path to a specific translation file (for example, in our case it would simply be i18n/en.txt). the delim character is the character used to separate the key from the translation, and in out case is thr "|" key. the final function should look something like `updateTL("i18n/en.txt","|")`
-
-![image](https://github.com/user-attachments/assets/3cf1a8f9-80c9-4370-b4e1-26d6e70530d3)
-
-[Next page](https://github.com/rwqfsfasxc100/ModMenu/wiki/Mod-Manifest)

@@ -35,3 +35,5 @@ custom_link="https://example.url"
 custom_link_name="Example url for the custom link"
 ```
 the quotes are left out from the example provided for ease of reading for this page. if you plan on using this, I would highly recommend reading them first.
+
+[Next page](https://github.com/rwqfsfasxc100/ModMenu/wiki/Implement-the-Compatibility-Button)

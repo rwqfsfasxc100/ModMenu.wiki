@@ -5,3 +5,5 @@ Pretty much each translation works on a newline with TRANSLATION|Translated text
 Once you have your translations written, head back to the ModMain.gd file to add them. Translations can be added either on initialization, or on ready. Loading them involves the `updateTL()`function. This has two arguments: relative translation path and deliminator character. The relative translation path the path to a specific translation file (for example, in our case it would simply be i18n/en.txt). the delim character is the character used to separate the key from the translation, and in out case is thr "|" key. the final function should look something like `updateTL("i18n/en.txt","|")`
 
 ![image](https://github.com/user-attachments/assets/3cf1a8f9-80c9-4370-b4e1-26d6e70530d3)
+
+[Next page](https://github.com/rwqfsfasxc100/ModMenu/wiki/Mod-Manifest)

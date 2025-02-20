@@ -137,3 +137,5 @@ Once that has been added, go back to the button scene, and click on the button n
 You'll want to connect this signal with the config menu node you created earlier. It should automatically select it as it should be the only one with a script, but to double check make sure that it's connected. Once done, it should bring you to the script and have added a new function, labeled `func _on_<Button Node Name>_pressed():`. in place of the `pass` function, you'll want to put in this code instead: `popup_centered()`, which handles the opening of the config popup. 
 
 This should be it for the button portion, the next section will go into the settings of the mod to prepare for the config menu.
+
+[Next page](https://github.com/rwqfsfasxc100/ModMenu/wiki/Settings-Configuration)
